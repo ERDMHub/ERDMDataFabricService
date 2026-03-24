@@ -1,0 +1,6 @@
+@ERDM.DataFabric.Service_HostAddress = http://localhost:5242
+
+GET {{ERDM.DataFabric.Service_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
